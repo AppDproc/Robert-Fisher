@@ -1,0 +1,399 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Noto Sans Armenian', sans-serif;
+    background: #f8f5ef;
+    color: #172b49;
+}
+
+header {
+    min-height: 80px;
+    background: #091d3c;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 5%;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    gap: 20px;
+}
+
+.logo {
+    color: #f5c45d;
+    font-size: 23px;
+    font-weight: 800;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+nav {
+    display: flex;
+    gap: 22px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: white;
+    font-size: 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #f5c45d;
+}
+
+.menu-btn {
+    display: none;
+    background: transparent;
+    color: white;
+    border: none;
+    font-size: 27px;
+    cursor: pointer;
+}
+
+.hero {
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    padding: 60px 9%;
+    background:
+        linear-gradient(90deg, rgba(5,20,45,.92), rgba(5,20,45,.15)),
+        url("https://images.unsplash.com/photo-1569396116180-210c182bedb8?w=1800") center/cover;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+    animation: appear 1s ease;
+}
+
+.eyebrow {
+    color: #f5c45d;
+    letter-spacing: 2px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-size: clamp(35px, 5vw, 58px);
+    line-height: 1.4;
+    margin: 20px 0;
+}
+
+.hero p {
+    font-size: 17px;
+    line-height: 1.9;
+    margin-bottom: 30px;
+}
+
+.main-btn {
+    display: inline-block;
+    background: #f5c45d;
+    color: #102443;
+    padding: 14px 25px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    text-decoration: none;
+    cursor: pointer;
+    transition: .3s;
+    font-family: inherit;
+}
+
+.main-btn:hover {
+    background: white;
+    transform: translateY(-4px);
+}
+
+.intro {
+    text-align: center;
+    padding: 75px 10%;
+}
+
+.intro h2, .cards-section h2, .quiz h2 {
+    font-size: 32px;
+    margin-bottom: 22px;
+    color: #10284d;
+}
+
+.intro p {
+    max-width: 850px;
+    margin: auto;
+    line-height: 2;
+    font-size: 16px;
+}
+
+.cards-section {
+    padding: 60px 5%;
+    background: #eaeef4;
+    text-align: center;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 40px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 8px 25px #10244316;
+    transition: .35s;
+    text-align: left;
+}
+
+.card:hover {
+    transform: translateY(-9px);
+    box-shadow: 0 15px 30px #10244330;
+}
+
+.card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.card-content {
+    padding: 23px;
+}
+
+.card h3 {
+    color: #10284d;
+    margin-bottom: 12px;
+    font-size: 19px;
+}
+
+.card p {
+    color: #59677b;
+    line-height: 1.8;
+    min-height: 65px;
+    font-size: 14px;
+}
+
+.card button {
+    background: #10284d;
+    color: white;
+    padding: 11px 17px;
+    border: none;
+    border-radius: 7px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-family: inherit;
+    transition: .3s;
+}
+
+.card button:hover {
+    background: #c99534;
+}
+
+.about {
+    min-height: 370px;
+    padding: 75px 10%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #10284d, #244c77);
+    color: white;
+}
+
+.about div {
+    max-width: 700px;
+}
+
+.about h2 {
+    font-size: 35px;
+    margin: 20px 0;
+}
+
+.about p {
+    line-height: 2;
+    margin-bottom: 25px;
+}
+
+.quiz {
+    padding: 75px 7%;
+    text-align: center;
+}
+
+.quiz-box {
+    background: white;
+    max-width: 700px;
+    margin: 35px auto 0;
+    padding: 35px;
+    border-radius: 18px;
+    box-shadow: 0 10px 35px #10244318;
+}
+
+.quiz-box h3 {
+    margin-bottom: 25px;
+}
+
+.answers {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 15px;
+}
+
+.answers button {
+    background: #edf1f7;
+    border: 2px solid transparent;
+    padding: 15px;
+    border-radius: 10px;
+    font-family: inherit;
+    font-size: 15px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.answers button:hover {
+    border-color: #c99534;
+    background: #fff6df;
+}
+
+.answers button:disabled {
+    cursor: default;
+}
+
+.correct {
+    background: #d7f5df !important;
+    border-color: #35a75b !important;
+}
+
+.wrong {
+    background: #ffe0e0 !important;
+    border-color: #d94b4b !important;
+}
+
+#feedback {
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+#result {
+    color: #b17b1e;
+    margin-top: 20px;
+}
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: #0009;
+    z-index: 200;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-content {
+    background: white;
+    width: 100%;
+    max-width: 500px;
+    padding: 40px;
+    border-radius: 18px;
+    position: relative;
+    animation: appear .3s;
+}
+
+.modal-content h2 {
+    margin-bottom: 20px;
+}
+
+.modal-content p {
+    line-height: 2;
+}
+
+.close {
+    position: absolute;
+    top: 10px;
+    right: 18px;
+    background: none;
+    border: none;
+    font-size: 30px;
+    cursor: pointer;
+}
+
+footer {
+    background: #091d3c;
+    color: white;
+    text-align: center;
+    padding: 40px 15px;
+    line-height: 2.2;
+}
+
+footer h2 {
+    color: #f5c45d;
+}
+
+@keyframes appear {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    nav {
+        gap: 12px;
+    }
+}
+
+@media (max-width: 650px) {
+    header {
+        flex-wrap: wrap;
+    }
+
+    .menu-btn {
+        display: block;
+    }
+
+    nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        padding: 15px 0;
+    }
+
+    nav.show {
+        display: flex;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 40px 7%;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .answers {
+        grid-template-columns: 1fr;
+    }
+
+    .quiz-box {
+        padding: 22px;
+    }
+}

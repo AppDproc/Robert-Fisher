@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Հայկական մշակույթի աշխարհը</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Armenian:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header>
+    <a href="#home" class="logo">✥ Հայկական մշակույթ</a>
+    <nav>
+        <a href="#home">Գլխավոր</a>
+        <a href="#history">Պատմություն</a>
+        <a href="#art">Արվեստ</a>
+        <a href="#food">Խոհանոց</a>
+        <a href="#traditions">Ավանդույթներ</a>
+        <a href="#quiz">Վիկտորինա</a>
+    </nav>
+    <button class="menu-btn" id="menuBtn">☰</button>
+</header>
+
+<section class="hero" id="home">
+    <div class="hero-content">
+        <span class="eyebrow">Բարի գալուստ Հայաստան</span>
+        <h1>Հայկական մշակույթը՝<br>մեր ինքնության ուժը</h1>
+        <p>Բացահայտի՛ր հազարամյակների պատմություն ունեցող մեր գեղեցիկ մշակույթը, ավանդույթներն ու ազգային արժեքները։</p>
+        <a href="#history" class="main-btn">Սկսել բացահայտումը →</a>
+    </div>
+</section>
+
+<section class="intro" id="history">
+    <h2>Մեր պատմությունը</h2>
+    <p>Հայկական մշակույթը ձևավորվել է հազարամյակների ընթացքում։ Այն ներառում է հարուստ պատմություն, ճարտարապետություն, գրականություն, երաժշտություն և արվեստ։</p>
+</section>
+
+<section class="cards-section" id="art">
+    <h2>Բացահայտի՛ր հայկական մշակույթը</h2>
+    <div class="cards">
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1603565816030-6b389eeb23cb?w=700" alt="Հայկական եկեղեցի">
+            <div class="card-content">
+                <h3>Պատմություն և ճարտարապետություն</h3>
+                <p>Հայկական եկեղեցիներ, վանքեր և պատմական հուշարձաններ։</p>
+                <button onclick="showInfo('Հայաստանը հայտնի է իր հինավուրց վանքերով ու եկեղեցիներով։ Գառնիի տաճարը և Գեղարդի վանքը հայկական ճարտարապետության արժեքավոր հուշարձաններ են։')">Իմանալ ավելին</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1504609813442-a8924e83f76e?w=700" alt="Ազգային պար">
+            <div class="card-content">
+                <h3>Պար և երաժշտություն</h3>
+                <p>Հայկական ազգային պարերն ու երաժշտական գործիքները։</p>
+                <button onclick="showInfo('Քոչարին հայկական ամենահայտնի ազգային պարերից է։ Դուդուկը հայկական երաժշտության խորհրդանիշներից է։')">Իմանալ ավելին</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?w=700" alt="Երաժշտություն">
+            <div class="card-content">
+                <h3>Երաժշտություն</h3>
+                <p>Կոմիտաս, հայկական ժողովրդական երգեր և դուդուկ։</p>
+                <button onclick="showInfo('Կոմիտասը հայ երաժշտության մեծանուն ներկայացուցիչներից է։ Նա հավաքել և մշակել է բազմաթիվ ժողովրդական երգեր։')">Իմանալ ավելին</button>
+            </div>
+        </div>
+
+        <div class="card" id="food">
+            <img src="https://images.unsplash.com/photo-1547592180-85f173990554?w=700" alt="Հայկական ուտեստներ">
+            <div class="card-content">
+                <h3>Հայկական խոհանոց</h3>
+                <p>Համեղ ավանդական ուտեստներ՝ լավաշ, տոլմա և հարիսա։</p>
+                <button onclick="showInfo('Հայկական խոհանոցը հայտնի է իր բազմազանությամբ։ Լավաշը ներառված է ՅՈՒՆԵՍԿՕ-ի ոչ նյութական մշակութային ժառանգության ցանկում։')">Իմանալ ավելին</button>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1577083552431-6e5fd01aa342?w=700" alt="Հայկական գորգ">
+            <div class="card-content">
+                <h3>Արվեստ և արհեստներ</h3>
+                <p>Գորգագործություն, խեցեգործություն և մանրանկարչություն։</p>
+                <button onclick="showInfo('Հայկական արվեստի հայտնի նմուշներից են խաչքարերը, գորգերը, ձեռագրերի մանրանկարներն ու զարդարվեստը։')">Իմանալ ավելին</button>
+            </div>
+        </div>
+
+        <div class="card" id="traditions">
+            <img src="https://images.unsplash.com/photo-1513151233558-d860c5398176?w=700" alt="Տոնակատարություն">
+            <div class="card-content">
+                <h3>Ավանդույթներ և տոներ</h3>
+                <p>Վարդավառ, Տյառնընդառաջ, Ամանոր և հայկական սովորույթներ։</p>
+                <button onclick="showInfo('Հայկական տոներն արտահայտում են մեր ժողովրդի ուրախությունը, հավատալիքներն ու միասնականությունը։ Վարդավառը հայտնի է ջրախաղերով։')">Իմանալ ավելին</button>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<section class="about">
+    <div>
+        <span class="eyebrow">Մեր ինքնությունը</span>
+        <h2>Պահպանենք մեր մշակույթը</h2>
+        <p>Մշակույթը ժողովրդի հիշողությունն է։ Յուրաքանչյուր երգ, պար, գորգ, ձեռագիր և պատմական հուշարձան մեր ազգային ժառանգության մի մասն է։</p>
+        <a href="#quiz" class="main-btn">Ստուգել գիտելիքներս →</a>
+    </div>
+</section>
+
+<section class="quiz" id="quiz">
+    <h2>🧠 Ստուգի՛ր գիտելիքներդ</h2>
+    <p>Պատասխանի՛ր հարցերին և բացահայտի՛ր, թե որքան լավ գիտես հայկական մշակույթը։</p>
+    <div class="quiz-box">
+        <h3 id="question">1. Ո՞րն է հայկական ազգային հայտնի պարը։</h3>
+        <div id="answers" class="answers"></div>
+        <p id="feedback"></p>
+        <button id="nextBtn" class="main-btn" style="display:none">Հաջորդ հարցը →</button>
+        <h3 id="result"></h3>
+    </div>
+</section>
+
+<div id="infoModal" class="modal">
+    <div class="modal-content">
+        <button class="close" onclick="closeInfo()">×</button>
+        <h2>Գիտե՞ս արդյոք</h2>
+        <p id="infoText"></p>
+    </div>
+</div>
+
+<footer>
+    <h2>✥ Հայկական մշակույթ</h2>
+    <p>Մեր անցյալը՝ մեր հպարտությունը, մեր մշակույթը՝ մեր ապագան։</p>
+    <p>© 2026 Հայկական մշակույթի աշխարհը</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
